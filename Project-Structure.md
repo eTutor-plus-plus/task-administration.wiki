@@ -1,5 +1,3 @@
-# Project Structure
-
 The following table gives a high-level overview of the project structure.
 
 | Directory/File       | Description                                                                                              |
