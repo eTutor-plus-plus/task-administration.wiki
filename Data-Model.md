@@ -13,7 +13,8 @@ is used by several tasks. As with the tasks, the specific data is also managed b
 categories are organised hierarchically. Tasks, task groups and task categories always belong to an organizational unit. The `moodle_id` columns of
 tables `tasks`, `task_categories` and `organizational_units` are used for synchronisation with Moodle.
 
-![Logical Database Design](https://github.com/eTutor-plus-plus/task-administration/assets/13385585/c19cfed2-2133-401d-aaa8-e806609e2b34)
+![Logical Database Design](https://github.com/eTutor-plus-plus/task-administration/assets/13385585/7ce2249c-def5-4aa1-83f5-17276dad4c89)
+
 
 Tasks and task groups have a status. The status specifies whether a task is allowed to be used in quizzes or not. Following statuses are available:
 
